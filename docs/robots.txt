@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bharinosha.github.io/voice-clone/sitemap.xml
