@@ -1,0 +1,44 @@
+{
+  "bharinosha": {
+    "name": "homeUi.maintainerPalash",
+    "role": "homeUi.creatorCoreTeam",
+    "links": [
+      {
+        "kind": "website",
+        "handle": "palash.dev",
+        "href": "https://palash.dev"
+      },
+      {
+        "kind": "github",
+        "handle": "@bharinosha",
+        "href": "https://github.com/bharinosha"
+      },
+      {
+        "kind": "x",
+        "handle": "@ibharinosha",
+        "href": "https://x.com/ibharinosha"
+      }
+    ]
+  },
+  "velixio": {
+    "name": "homeUi.maintainerShimul",
+    "role": "homeUi.coreTeam",
+    "links": [
+      {
+        "kind": "website",
+        "handle": "shimul.me",
+        "href": "https://shimul.me"
+      },
+      {
+        "kind": "github",
+        "handle": "@velixio",
+        "href": "https://github.com/velixio"
+      },
+      {
+        "kind": "x",
+        "handle": "@shimuldn",
+        "href": "https://x.com/shimuldn"
+      }
+    ]
+  }
+}

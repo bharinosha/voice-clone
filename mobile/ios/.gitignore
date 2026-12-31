@@ -1,0 +1,10 @@
+.build/
+.cache/
+.generated/
+VoiceCloneKit/.build/
+VoiceCloneKit/.swiftpm/
+VoiceClone/VoiceClone.xcodeproj/
+**/xcuserdata/
+.DS_Store
+
+.build-*/

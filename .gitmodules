@@ -1,0 +1,3 @@
+[submodule "voiceclone-gallery"]
+	path = voiceclone-gallery
+	url = https://github.com/bharinosha/voiceclone-gallery.git
